@@ -5,6 +5,15 @@
   "snapchat": "ynb.toby",
   "instagram": "ynb.t0by",
   "github": "Tee4tobi",
-  "works": [],
-  "testimonials": []
+  "works": [
+    {
+      "category": "website",
+      "title": "TEE's CAFE",
+      "desc": "Tee's Cafe is a concept website and a fictional brand & web design Study for a portfolio",
+      "tools": "HTML, CSS, JavaScript",
+      "year": "2026",
+      "url": "https://tees-cafe.vercel.app/",
+      "image": "images/pic.png"
+    }
+  ]
 }
