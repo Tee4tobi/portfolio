@@ -1,0 +1,79 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: portfolio
+    label: My portfolio
+    type: file
+    path: data.json
+    fields:
+      - name: email
+        label: Email
+        type: string
+      - name: whatsapp
+        label: WhatsApp number
+        type: string
+      - name: phone
+        label: Phone number for calls
+        type: string
+      - name: snapchat
+        label: Snapchat username (without @)
+        type: string
+      - name: instagram
+        label: Instagram username (without @)
+        type: string
+      - name: github
+        label: GitHub username
+        type: string
+      - name: works
+        label: My work
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Type
+            type: select
+            required: true
+            options:
+              values:
+                - { value: website, label: Website }
+                - { value: flyer, label: Flyer }
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: desc
+            label: Short description
+            type: text
+          - name: details
+            label: Full story (leave an empty line between paragraphs)
+            type: text
+          - name: tools
+            label: What I used (separate with commas)
+            type: string
+          - name: year
+            label: Year
+            type: string
+          - name: url
+            label: Website link (websites only)
+            type: string
+          - name: image
+            label: Flyer or screenshot
+            type: image
+      - name: testimonials
+        label: Testimonials
+        type: object
+        list: true
+        fields:
+          - name: quote
+            label: What they said
+            type: text
+            required: true
+          - name: name
+            label: Client name
+            type: string
+            required: true
+          - name: business
+            label: Business or role
+            type: string
