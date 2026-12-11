@@ -25,6 +25,15 @@
       "year": "2026",
       "url": "https://portfolio-phi-six-oml7fmkp9s.vercel.app",
       "image": "images/preview.png"
+    },
+    {
+      "category": "flyer",
+      "title": "Skincare Flyer",
+      "desc": "A concept flyer for a skincare brand",
+      "details": "This is an editorial skincare advertisement concept designed around botanical minimalism and visual clarity. Pairing a muted sage, cream, and warm neutral palette with classic serif typography, the layout balances clean product composition with scannable benefit icons and calm, unhurried copy to communicate pure ingredients and daily skincare rituals.",
+      "tools": "Canva",
+      "year": "2026",
+      "image": "images/Untitled Design (1).png"
     }
   ]
 }
