@@ -34,6 +34,15 @@
       "tools": "Canva",
       "year": "2026",
       "image": "images/Untitled Design (1).png"
+    },
+    {
+      "category": "flyer",
+      "title": "Tee's Cafe",
+      "desc": "A concept flyer for a cafe",
+      "details": "Tee’s Café is a promotional flyer concept created to extend the café’s brand identity into print and social media. Rich espresso tones, bold cream display typography, and dynamic coffee-and-croissant imagery work together to capture warmth and aroma at first glance, anchored by a clear breakdown of daily specialties and direct location details.",
+      "tools": "Canva",
+      "year": "2026",
+      "image": "images/Tee’s Café.png"
     }
   ]
 }
