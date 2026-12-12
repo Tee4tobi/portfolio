@@ -5,44 +5,5 @@
   "snapchat": "ynb.toby",
   "instagram": "ynb.t0by",
   "github": "Tee4tobi",
-  "works": [
-    {
-      "category": "website",
-      "title": "TEE's CAFE",
-      "desc": "Tee's Cafe is a concept website and a fictional brand & web design Study for a portfolio",
-      "details": "Tee’s Café is a fictional hospitality brand and web design concept created to showcase editorial minimalism and mobile-first front-end craftsmanship. Inspired by quiet neighborhood cafés and luxury visual restraint, the site pairs warm earthy tones and serif typography with subtle, tactile motion to create an unhurried, welcoming digital experience.",
-      "tools": "HTML, CSS, JavaScript",
-      "year": "2026",
-      "url": "https://tees-cafe.vercel.app/",
-      "image": "images/pic.png"
-    },
-    {
-      "category": "website",
-      "title": "My Portfolio",
-      "desc": "This is a portfolio website showcasing the past websites and flyers I've done. ",
-      "details": "I am a web developer, web designer, and graphic designer focused on building clean, mobile-first websites and cohesive visual identities. Combining sharp front-end engineering with editorial typography and restrained layouts, I turn ideas into responsive digital experiences and promotional visuals that help brands stand out and connect with their audience.",
-      "tools": "HTML, CSS, JavaScript",
-      "year": "2026",
-      "url": "tobifolaranmi.vercel.app",
-      "image": "images/preview.png"
-    },
-    {
-      "category": "flyer",
-      "title": "Skincare Flyer",
-      "desc": "A concept flyer for a skincare brand",
-      "details": "This is an editorial skincare advertisement concept designed around botanical minimalism and visual clarity. Pairing a muted sage, cream, and warm neutral palette with classic serif typography, the layout balances clean product composition with scannable benefit icons and calm, unhurried copy to communicate pure ingredients and daily skincare rituals.",
-      "tools": "Canva",
-      "year": "2026",
-      "image": "images/Untitled Design (1).png"
-    },
-    {
-      "category": "flyer",
-      "title": "Tee's Cafe",
-      "desc": "A concept flyer for a cafe",
-      "details": "Tee’s Café is a promotional flyer concept created to extend the café’s brand identity into print and social media. Rich espresso tones, bold cream display typography, and dynamic coffee-and-croissant imagery work together to capture warmth and aroma at first glance, anchored by a clear breakdown of daily specialties and direct location details.",
-      "tools": "Canva",
-      "year": "2026",
-      "image": "images/Tee’s Café.png"
-    }
-  ]
+  "works": []
 }

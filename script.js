@@ -32,7 +32,7 @@ function reveal(selector) {
   });
 }
 
-reveal('.hero-banner > *, .archive-header, .letters > .archive-title-row, .dossier-card');
+reveal('.hero-banner > *, .archive-header, .dossier-card');
 
 // The headline drifts back and fades as you scroll past it
 const hero = document.querySelector('.hero-headline');
@@ -72,14 +72,11 @@ function cleanData(raw) {
       instagram: String(raw.instagram || '').trim().replace(/^@/, ''),
       github: String(raw.github || '').trim().replace(/^@/, '')
     },
-    works,
-    testimonials: (raw.testimonials || [])
-      .filter((t) => t && t.quote && t.name)
-      .map((t) => ({ quote: esc(t.quote), name: esc(t.name), business: esc(t.business) }))
+    works
   };
 }
 
-function initPortfolio({ contact, works, testimonials }) {
+function initPortfolio({ contact, works }) {
   // Full-size flyer modal
   document.addEventListener('click', (e) => {
     const zoomBtn = e.target.closest('.zoom-flyer-btn');
@@ -249,21 +246,6 @@ function initPortfolio({ contact, works, testimonials }) {
     renderFolders();
     const linked = findFolder();
     if (linked) showFolder(linked);
-  }
-
-  // TESTIMONIALS
-  const letters = document.getElementById('letters');
-  if (letters) {
-    letters.innerHTML = testimonials.length
-      ? testimonials
-          .map((t) => `
-            <figure class="dossier-card letter">
-              <blockquote>&ldquo;${t.quote}&rdquo;</blockquote>
-              <figcaption><strong>${t.name}</strong>${t.business ? ', ' + t.business : ''}</figcaption>
-            </figure>`)
-          .join('')
-      : '<p class="empty-note">Client testimonials are coming soon.</p>';
-    reveal('.letter, #letters .empty-note');
   }
 
   // 2. ABOUT & CONTACT PAGE

@@ -61,19 +61,3 @@ content:
           - name: image
             label: Flyer or screenshot
             type: image
-      - name: testimonials
-        label: Testimonials
-        type: object
-        list: true
-        fields:
-          - name: quote
-            label: What they said
-            type: text
-            required: true
-          - name: name
-            label: Client name
-            type: string
-            required: true
-          - name: business
-            label: Business or role
-            type: string

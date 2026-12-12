@@ -911,7 +911,7 @@ dialog.folder-file::backdrop { background: rgba(17, 17, 17, 0.8); }
 .file-page .spec-chip { display: inline-block; line-height: 1.4; margin-right: 0.3rem; }
 .file-page .file-link { clear: both; padding-top: 0.6rem; margin: 0; }
 
-/* ---------- Folder tabs on cards, testimonials ---------- */
+/* ---------- Folder tabs on cards ---------- */
 .dossier-card { position: relative; margin-top: 15px; }
 .dossier-card::before {
   content: "";
@@ -925,10 +925,6 @@ dialog.folder-file::backdrop { background: rgba(17, 17, 17, 0.8); }
   border-bottom: 0;
   border-radius: 9px 9px 0 0;
 }
-.letters { margin-top: 1.8rem; }
-.letters-list { display: flex; flex-direction: column; gap: 0.5rem; }
-.letter blockquote { font-family: var(--font-serif); font-size: 1.1rem; line-height: 1.4; margin-bottom: 0.7rem; overflow-wrap: break-word; }
-.letter figcaption { font-family: var(--font-mono); font-size: 0.68rem; color: var(--ink-muted); }
 
 /* ---------- Motion ---------- */
 .hero-headline { transform-origin: left center; }
@@ -989,7 +985,6 @@ dialog.folder-file::backdrop { background: rgba(17, 17, 17, 0.8); }
 
 /* Section headings get a highlighter stripe */
 .section-heading { background: linear-gradient(transparent 58%, var(--green) 0); padding: 0 0.2rem; }
-.letters .section-heading { background-image: linear-gradient(transparent 58%, var(--pink) 0); }
 
 /* Filter buttons */
 .pill-btn[data-filter="website"]:not(.active) { background: var(--sky); }
@@ -1002,14 +997,10 @@ dialog.folder-file, dialog.folder-file .file-bar { background: var(--tab); }
 .file-page { background: linear-gradient(var(--tint), #FFFFFF 220px); }
 .file-page .spec-chip { background: var(--tint); border-color: var(--border-ink); }
 
-/* Cards on About, Contact and testimonials */
+/* Cards on About and Contact */
 .dossier-card:nth-of-type(odd)::before { background: var(--tomato); }
 .dossier-card:nth-of-type(even)::before { background: var(--green); }
 .about-stack .dossier-card:nth-of-type(even) { background: #E9EDFF; }
-.letter:nth-of-type(3n+1) { background: #FFEAF2; }
-.letter:nth-of-type(3n+2) { background: #E3F6EA; }
-.letter:nth-of-type(3n) { background: #FFFBD1; }
-.letter::before { background: var(--lilac) !important; }
 
 /* ---------- Cover: folder opening ---------- */
 .flying-sheet {
@@ -1066,15 +1057,7 @@ dialog.folder-file, dialog.folder-file .file-bar { background: var(--tab); }
   .folder-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem 1.25rem; }
   .work-folder-body { min-height: 180px; padding: 1rem; }
   .work-folder-title { font-size: 1.5rem; }
-  .letters-list, .about-stack {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
-    align-items: start;
-    align-content: start;
-  }
-  .letters-list .empty-note { grid-column: 1 / -1; }
-  .dossier-card { padding: 1.4rem; }
+      .dossier-card { padding: 1.4rem; }
   dialog.folder-file { width: min(820px, 94vw); padding: 0 1.2rem 1.4rem; }
   .file-page { padding: 1.75rem; }
   .file-page h2 { font-size: 2.4rem; }
@@ -1106,8 +1089,7 @@ dialog.folder-file, dialog.folder-file .file-bar { background: var(--tab); }
   .hero-actions { grid-area: 2 / 2; align-self: start; }
   .hero-metrics { grid-area: 3 / 2; align-self: start; }
   .folder-grid { grid-template-columns: repeat(4, 1fr); }
-  .letters-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
+  }
 
 /* ---------- Fill the whole screen on every device ---------- */
 .mobile-frame { max-width: none; border: 0; }
@@ -1115,8 +1097,7 @@ dialog.folder-file, dialog.folder-file .file-bar { background: var(--tab); }
 @media (min-width: 700px) {
   .site-header, .hero-banner, .editorial-sheet, .site-footer { padding-left: 4vw; padding-right: 4vw; }
   .folder-grid { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
-  .letters-list { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
-  .about-stack { align-items: stretch; align-content: stretch; }
+    .about-stack { align-items: stretch; align-content: stretch; }
   .about-stack .dossier-card { display: flex; flex-direction: column; }
   .card-cta-row { margin-top: auto; padding-top: 0.85rem; align-self: flex-start; }
   .spec-row { grid-template-columns: 5.5rem 1fr; }
