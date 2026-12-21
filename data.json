@@ -43,6 +43,16 @@
       "tools": "Canva",
       "year": "2026",
       "image": "images/Tee’s Café.png"
+    },
+    {
+      "category": "website",
+      "title": "ROSETTE",
+      "desc": "Rosette is a concept e-commerce website for a heels-only shoe brand. I designed and built it in plain HTML, CSS and JavaScript: seven pages, a working shopping bag and checkout flow, and a minimal editorial look in blush and burgundy",
+      "details": "Rosette is a fictional footwear brand and web design concept created to showcase editorial minimalism and front-end craftsmanship. The story begins with sore feet. After too many weddings spent carrying heels in a tote bag, its imagined founder started sketching shoes in a notebook, with a rule that if she couldn't dance in the heel, it wouldn't be made. The first pair was blush pink with a burgundy sole, stitched on a friend's workbench and danced in until closing time. That pair became the Camille, and Rosette grew around it as a label that makes only heels.\n\nThe site carries that story through quiet details. A white canvas and light geometric type let the shoes lead, blush and burgundy appear only as accents, and slow, scroll-led motion keeps the pace unhurried, from the first look to the last step of checkout.",
+      "tools": "HTML, CSS, JavaScript",
+      "year": "2026",
+      "url": "rosette-shoes.vercel.app",
+      "image": "images/rosette .png"
     }
   ]
 }
